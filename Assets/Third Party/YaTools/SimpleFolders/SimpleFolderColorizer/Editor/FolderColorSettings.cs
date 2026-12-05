@@ -20,6 +20,12 @@ namespace YaTools.SimpleFolders.SimpleFolderColorizer.Editor
         private Dictionary<string, Color> colorMap = new Dictionary<string, Color>();
         private Dictionary<string, int> entryIndexMap = new Dictionary<string, int>();
 
+        public const int MaxQuickColors = 7;
+
+        public List<Color> quickColors = new List<Color>();
+        public bool applyToSubfolders;
+        public bool ignoreColored;
+        public bool quickPopupOnHold = true;
 
         private static FolderColorSettings instance;
         public static FolderColorSettings Instance
@@ -78,9 +84,24 @@ namespace YaTools.SimpleFolders.SimpleFolderColorizer.Editor
             }
         }
 
-        private void OnEnable() => RebuildMaps();
+        private void OnEnable()
+        {
+            RebuildMaps();
+            Undo.undoRedoPerformed += OnUndoRedo;
+        }
 
-        private void OnDisable() => instance = null;
+        private void OnDisable()
+        {
+            Undo.undoRedoPerformed -= OnUndoRedo;
+            instance = null;
+        }
+
+        private void OnUndoRedo()
+        {
+            RebuildMaps();
+            EditorUtility.SetDirty(this);
+            EditorApplication.RepaintProjectWindow();
+        }
 
         private void RebuildMaps()
         {
@@ -156,6 +177,30 @@ namespace YaTools.SimpleFolders.SimpleFolderColorizer.Editor
                 RebuildMaps();
                 Save();
             }                
+        }
+
+        public void SetQuickColor(int slot, Color color)
+        {
+            int existing = quickColors.IndexOf(color);
+            if (existing >= 0 && existing == slot) return;
+
+            if (slot >= 0 && slot < quickColors.Count)
+            {
+                if (existing >= 0)
+                    quickColors[existing] = quickColors[slot];
+
+                quickColors[slot] = color;
+            }
+            else if (existing < 0 && quickColors.Count < MaxQuickColors)
+            {
+                quickColors.Add(color);
+            }
+        }
+
+        public void RemoveQuickColorAt(int index)
+        {
+            if (index >= 0 && index < quickColors.Count)
+                quickColors.RemoveAt(index);
         }
     }
 }

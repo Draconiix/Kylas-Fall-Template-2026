@@ -18,6 +18,6 @@ AssetOrigin:
   serializedVersion: 1
   productId: 371154
   packageName: Simple Folder Colorizer
-  packageVersion: 1.0.1
-  assetPath: Assets/YaTools/SimpleFolders/SimpleFolderColorizer/Editor/FolderColorWindow.cs
-  uploadId: 921894
+  packageVersion: 1.2.0
+  assetPath: Assets/Third Party/YaTools/SimpleFolders/SimpleFolderColorizer/Editor/FolderColorWindow.cs
+  uploadId: 1008208

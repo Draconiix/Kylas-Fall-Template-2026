@@ -11,8 +11,10 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 57ed6a95224d46044999e66337ec4be7, type: 3}
   m_Name: FolderColorSettings
-  m_EditorClassIdentifier: Yasinski.SimpleFolders.Colorizer.Editor::YaTools.SimpleFolders.SimpleFolderColorizer.Editor.FolderColorSettings
+  m_EditorClassIdentifier: 
   folderColors:
+  - guid: 60b73bb12d860e848b1598adc16f0027
+    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
   - guid: dfb42a038610d194aa9179c35a83f7dc
     color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
   - guid: 4897c1430a1fb324d8924517ae76a433
@@ -21,45 +23,29 @@ MonoBehaviour:
     color: {r: 1, g: 0.48235294, b: 0.48235294, a: 1}
   - guid: 131f55f5a4cf8994da71498678a18618
     color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
+  - guid: 481b3b090886fbd478ad8f62ba248db3
+    color: {r: 1, g: 0.60784316, b: 0.48235294, a: 1}
   - guid: 90e2c721add491a4dafb4e79a5fb7a5a
     color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
   - guid: 1a114e7d3b47b4f49b004cbc281e0a90
     color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: f0976c1437116c6419d1ad972b5e460a
-    color: {r: 1, g: 0.48235294, b: 0.48235294, a: 1}
-  - guid: f6701b62f6c3d84418913358c1b0b814
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: e838cc3693087e248abe2ad7112ed0b7
+  - guid: 9e42c51aa72eb9241a58923ccb5a22d6
     color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
   - guid: 65e17fd4db18ae6498a0542a0519fa9f
     color: {r: 1, g: 0.60784316, b: 0.48235294, a: 1}
-  - guid: 8732574f74d2a6645838b8d628c1638f
-    color: {r: 1, g: 0.48235294, b: 0.48235294, a: 1}
+  - guid: e838cc3693087e248abe2ad7112ed0b7
+    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
+  - guid: f6701b62f6c3d84418913358c1b0b814
+    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
+  - guid: f0976c1437116c6419d1ad972b5e460a
+    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
   - guid: 85a3e6c8e57cb384787798d950873b39
     color: {r: 1, g: 0.60784316, b: 0.48235294, a: 1}
-  - guid: 8748c195dbeb32d4abe19f142ed64697
+  - guid: 8732574f74d2a6645838b8d628c1638f
+    color: {r: 1, g: 0.60784316, b: 0.48235294, a: 1}
+  - guid: 517e12a4fb9fbdb41b415bbb31fb41e4
     color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: a2072ee568216ca43b866b392526b20f
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: 9e42c51aa72eb9241a58923ccb5a22d6
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: 70648113d0f9c4644b9f86941009f8e3
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: f7647c7b4fc446e4fa46773a73155753
-    color: {r: 1, g: 0.48235294, b: 0.48235294, a: 1}
-  - guid: 23000afc7614367429e77623948a0c68
-    color: {r: 1, g: 0.48235294, b: 0.48235294, a: 1}
-  - guid: 9dcbd84af8c7a904e824a21b76c8584f
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: 481b3b090886fbd478ad8f62ba248db3
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: 31feffc51f70bf545846d69cf4398491
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: de36ce731dd8d5f47a5fd9a1b6df439d
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: 7a68679651b30854790f50d0dd2dff4d
-    color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
-  - guid: 60b73bb12d860e848b1598adc16f0027
+  - guid: f61bea0102a387f4ebb2586f30e1f700
     color: {r: 0.6156863, g: 0.9411765, b: 0.627451, a: 1}
   customPresets:
   - {r: 1, g: 0.48235294, b: 0.48235294, a: 1}
@@ -77,3 +63,7 @@ MonoBehaviour:
   - {r: 0.627451, g: 0.627451, b: 0.627451, a: 1}
   - {r: 0.3764706, g: 0.3764706, b: 0.3764706, a: 1}
   - {r: 0.16470589, g: 0.16470589, b: 0.16470589, a: 1}
+  quickColors: []
+  applyToSubfolders: 0
+  ignoreColored: 0
+  quickPopupOnHold: 1

@@ -10,7 +10,7 @@ public class PressurePlate : MonoBehaviour
     private Vector3 doorClosedPosition;
     private Vector3 doorOpenPosition;
 
-    void start()
+    void Start()
     {
         if(door != null)
         {
