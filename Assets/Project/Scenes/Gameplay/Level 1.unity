@@ -9304,6 +9304,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba7a2dc7945dcc24ba368d85cb00a7fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressurePlate
+  door: {fileID: 937403033}
+  doorOpenHeight: 5
+  doorSpeed: 2
 --- !u!43 &1740887937
 Mesh:
   m_ObjectHideFlags: 0

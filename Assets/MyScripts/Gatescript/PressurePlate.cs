@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class PressurePlate : MonoBehaviour
@@ -13,7 +12,7 @@ public class PressurePlate : MonoBehaviour
 
     void start()
     {
-        if(Door != null)
+        if(door != null)
         {
             doorClosedPosition = door.position;
             doorOpenPosition = doorClosedPosition + Vector3.up * doorOpenHeight;
